@@ -5,7 +5,7 @@ namespace AttributeBasedRouting.Controllers
     [Route("Home")]
     public class HomeController : Controller
     {
-
+        // Attribute Routing
         [Route("")]
         [Route("Index")]
         [Route("~/")]
